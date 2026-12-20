@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local media / generated work (never commit large assets here)
+clips/
+photos/
+mv_work/
+final_mv.mp4
+*.mp4
+*.m4a
+*.wav
+
+# OS
+.DS_Store

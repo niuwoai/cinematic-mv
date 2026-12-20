@@ -1,0 +1,5 @@
+yt-dlp>=2026.12.12
+Pillow>=10.0.0
+# Optional (use a Python 3.12 venv for asr_transcribe.py):
+# faster-whisper>=1.0
+# numpy>=1.26
