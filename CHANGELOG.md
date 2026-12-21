@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-21
+
+### Changed
+
+- Late-life memorial portraits are now held for about **2 seconds** (48 frames @ 24 fps), matching young portraits. The saved screen time is reallocated to film footage so the total runtime stays unchanged.
+- Updated `SKILL.md`, both READMEs and the case study to reflect the 2-second late-life portrait rule (example project now has 79 shots, still 5243 frames / 3:38.458 s).
+
 ## [1.0.0] - 2026-12-21
 
 ### Added
@@ -23,4 +30,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bilingual documentation: `README.md` (English) and `README.zh-CN.md` (Chinese).
 - MIT License.
 
+[1.0.1]: https://github.com/niuwoai/cinematic-mv/releases/tag/v1.0.1
 [1.0.0]: https://github.com/niuwoai/cinematic-mv/releases/tag/v1.0.0

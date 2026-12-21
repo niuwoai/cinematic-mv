@@ -2,7 +2,7 @@
 
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-6B4FBB)](SKILL.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](CHANGELOG.md)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
 
 **English** · [简体中文](README.zh-CN.md)
@@ -53,7 +53,7 @@ These are the default house rules of the skill. They came from repeated review f
 
 1. **Keep stills brief — leave once the viewer has read them.**
    - Young portrait: ~**2 s** (name + birth–death years).
-   - Late-life portrait: ~**4.5–5 s** (name, years, death date, age at death).
+   - Late-life portrait: ~**2 s** (name, years, death date, age at death).
    - Singer memorial cards: ~**5 s total exposure**, e.g. 2.5 s card over the performance shot + 2.5 s card over the portrait.
    - Ensemble cards: ~**1.5 s per person**; Bruce Lee-style 3-photo card: ~4–5 s total.
 2. **Never cut sound off abruptly.**
@@ -100,7 +100,7 @@ cinematic-mv/
 ├── README.md                         # English documentation (this file)
 ├── README.zh-CN.md                   # Chinese documentation
 ├── LICENSE                           # MIT License
-├── VERSION                           # 1.0.0
+├── VERSION                           # 1.0.1
 ├── CHANGELOG.md                      # Release notes
 ├── .gitignore
 ├── scripts/
@@ -330,7 +330,7 @@ Still-frame duration reference:
 | Card type | Duration |
 |---|---|
 | Young portrait (name + years) | 2.0 s (48 frames @ 24 fps) |
-| Late-life portrait (+ death date + age) | 4.5–5.0 s (108–120 frames) |
+| Late-life portrait (+ death date + age) | 2.0 s (48 frames @ 24 fps) |
 | Singer memorial card | 2.5 s over performance shot + 2.5 s over portrait = 5 s exposure |
 | Multi-photo card (e.g. Bruce Lee, 3 photos) | 4–5 s combined |
 | Card overlaid on a clip + short photo | ~6 s total exposure |
@@ -378,7 +378,7 @@ Check by eye as well:
 - Homebrew `ffmpeg`/`ffprobe` (used with Pillow-rendered PNG overlays; `drawtext` not required)
 - Python 3.15 virtualenv with `yt-dlp 2026.12.12`, `Pillow`
 - Python 3.12 virtualenv with `faster-whisper 1.2.1`, `numpy` for ASR
-- Real project: 77 shots, 5243 frames, 3:38.458, 1080×1920 H.264 + AAC; full decode passed, manifest validation 0 errors
+- Real project: 79 shots, 5243 frames, 3:38.458, 1080×1920 H.264 + AAC; full decode passed, manifest validation 0 errors
 
 ---
 

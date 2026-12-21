@@ -2,7 +2,7 @@
 
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-6B4FBB)](SKILL.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](CHANGELOG.md)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
 
 [English](README.md) · **简体中文**
@@ -53,7 +53,7 @@
 
 1. **静止照片要短，看清就跳走**
    - 年轻照：约 **2 秒**（姓名 + 生卒年）。
-   - 晚年照：约 **4.5–5 秒**（姓名、生卒年、去世日期、享年/年仅）。
+   - 晚年照：约 **2 秒**（姓名、生卒年、去世日期、享年/年仅），看清就切走。
    - 歌星纪念卡：总共 **5 秒左右曝光**，例如演唱镜头后叠 2.5 秒卡片 + 照片 2.5 秒卡片。
    - 群像：每人约 **1.5 秒**；李小龙这类三图共卡：合计 4–5 秒。
 2. **声音绝不能戛然而止**
@@ -100,7 +100,7 @@ cinematic-mv/
 ├── README.md                         # 英文文档
 ├── README.zh-CN.md                   # 中文文档（本文件）
 ├── LICENSE                           # MIT 许可证
-├── VERSION                           # 1.0.0
+├── VERSION                           # 1.0.1
 ├── CHANGELOG.md                      # 版本记录
 ├── .gitignore
 ├── scripts/
@@ -330,7 +330,7 @@ python scripts/render_mv.py --config ./mv_config.py --finish
 | 卡片类型 | 时长 |
 |---|---|
 | 年轻照（姓名 + 生卒年） | 2.0 秒（48 帧 @24fps） |
-| 晚年照（+ 去世日期 + 年龄） | 4.5–5.0 秒（108–120 帧） |
+| 晚年照（+ 去世日期 + 年龄） | 2.0 秒（48 帧 @24fps） |
 | 歌星纪念卡 | 演唱镜头叠卡 2.5 秒 + 照片 2.5 秒 = 5 秒曝光 |
 | 多图共卡（如李小龙 3 图） | 合计 4–5 秒 |
 | 卡片叠在镜头上 + 短照片 | 合计约 6 秒曝光 |
@@ -378,7 +378,7 @@ python scripts/validate_manifest.py ./mv_work/manifest.json --output final_mv.mp
 - Homebrew `ffmpeg` / `ffprobe`（配合 Pillow 渲染 PNG 字幕，不依赖 `drawtext`）
 - Python 3.15 虚拟环境 + `yt-dlp 2026.12.12`、`Pillow`
 - Python 3.12 虚拟环境 + `faster-whisper 1.2.1`、`numpy` 用于 ASR
-- 真实项目：77 个镜头、5243 帧、3:38.458、1080×1920 H.264 + AAC；完整解码通过，清单校验 0 错误
+- 真实项目：79 个镜头、5243 帧、3:38.458、1080×1920 H.264 + AAC；完整解码通过，清单校验 0 错误
 
 ---
 
@@ -386,7 +386,7 @@ python scripts/validate_manifest.py ./mv_work/manifest.json --output final_mv.mp
 
 详见 [`references/case-80s-hk-nostalgia.md`](references/case-80s-hk-nostalgia.md)，记录了 80 后港片怀旧 MV 的完整复盘：
 
-- 77 个镜头的最终结构与帧预算；
+- 79 个镜头的最终结构与帧预算；
 - 经 ASR 核对的《大话西游》告白时间码（含「剑在咽喉」「一万年」）；
 - 如何缩短静帧同时保证能读清；
 - 为什么需要 `audio_group` 与分音源淡化；
